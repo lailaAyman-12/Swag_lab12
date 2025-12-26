@@ -18,6 +18,7 @@ public class CartSteps {
     public void i_add_the_backpack_to_the_cart() {
         productsPage.waitForProductsPage();
         productsPage.addBackpack();
+        System.out.println("hello");
     }
 
     @And("I open the cart")
